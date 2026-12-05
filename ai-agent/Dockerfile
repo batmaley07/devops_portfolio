@@ -11,7 +11,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # 5. Копируем наш скрипт
-COPY bot.py .
+COPY app.py .
 
 # 6. Команда, которая запускается при старте контейнера
-CMD ["python", "bot.py"]
+CMD ["python", "app.py"]
